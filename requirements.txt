@@ -1,0 +1,15 @@
+# Pytorch index URL
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# PyTorch
+torch
+
+# Hugging Face 
+peft
+transformers
+datasets
+bitsandbytes
+timm
+
+# Data Tools
+pypdf
